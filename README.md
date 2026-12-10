@@ -35,3 +35,15 @@ library(hera)
 # TRUE in a xeus-r notebook, FALSE elsewhere
 is_xeusr()
 ```
+
+## Compatibility with xeus-r
+
+hera calls the kernel through an API that xeus-r provides to R code. Its
+version changes only when the API changes in ways that break hera, and the
+kernel lists what it supports, so hera and xeus-r are released
+independently. Outside a kernel, or in a kernel that is too old, hera's
+functions fall back, or signal an error that says so.
+
+| hera | Kernel API | First xeus-r release with it |
+| --- | --- | --- |
+| 0.7.0 | 1 | 0.12.0 |

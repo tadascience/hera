@@ -10,9 +10,9 @@ is_xeusr()
 \code{TRUE} in a xeus-r kernel, \code{FALSE} otherwise.
 }
 \description{
-Tests whether the current R session is embedded in a running xeus-r
-Jupyter kernel. hera's functions forward to the kernel when it is, and
-fall back otherwise.
+Tests whether the current R session runs in a xeus-r Jupyter kernel that
+provides the API hera uses. hera's functions forward to the kernel when
+it does, and fall back otherwise.
 }
 \examples{
 is_xeusr()
