@@ -8,3 +8,10 @@
   class `hera_kernel_unavailable`; in a kernel that does not support them,
   of class `hera_kernel_unsupported`. `is_xeusr()` is `TRUE` in kernels that
   provide the API, from xeus-r 0.12.0.
+* `mime_bundle()` and `mime_types()` represent R objects in notebooks, and
+  packages register methods for their classes, listing hera in `Suggests`
+  (#2). Objects are shown as text as the kernel shows them, or as `print()`
+  writes them outside a kernel. htmltools tags are standalone HTML pages.
+* `display()` shows an object in the cell's output, and prints it outside a
+  kernel. `display_data()` publishes representations; `clear_output()`
+  clears the output, and does nothing outside a kernel.
