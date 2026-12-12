@@ -1,0 +1,7 @@
+# Paths whose changes need a closer review, and why.
+# For reviewers, human or AI. Format: https://github.com/tadascience/team/blob/main/critical-paths.md
+
+[[critical]]
+paths = ["NAMESPACE", "R/"]
+reason = "the API packages extend xeus-r with, including the widget packages; the kernel API version"
+review = "ecosystem"
